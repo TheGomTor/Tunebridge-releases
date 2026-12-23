@@ -24,6 +24,7 @@ This repository holds only the finished apps. Each release is one build and has 
 **Also in Tunebridge 2 and 3**
 - **Listen together:** you and your friends hear the same songs at the same moment.
 - Podcast downloads, chapters, descriptions, skip buttons and a speed for each show.
+- TuneIn radio stations by category.
 - Pinned favourites on Home, and Continue listening from the exact second.
 - The settings for own servers, OneDrive and Android Auto are hidden.
 
@@ -31,7 +32,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - A new look and Now Playing, with a waveform for every source and the whole song's shape on the progress bar.
 - Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
 - New releases and On this day on Home, share cards, song comments, a quick settings tile and app icon shortcuts.
-- Batch downloads, search commands, CSV playlist import and TuneIn.
+- Batch downloads, search commands and CSV playlist import.
 
 ## Install
 
