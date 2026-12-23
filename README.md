@@ -25,6 +25,17 @@ build changed something for it. Tap **Update**, allow **Install unknown apps** f
 **Update** in Android's installer. Your music, playlists and settings stay. You can also check by hand in Settings ›
 Backup & help › About Tunebridge › **Check for updates**.
 
+### One-time step for Tunebridge 2 and 3 (from build 406)
+
+If you have **Tunebridge 2 2.2.48 or older**, or **Tunebridge 3 3.0.52 or older**, the in-app update stops with
+"Couldn't update: The download isn't the version that was offered". Install the newer version by hand once:
+
+1. Open the newest release below on your phone.
+2. Tap `Tunebridge-2.2.NN.apk` (Tunebridge 2) or `Tunebridge-3.0.NN.apk` (Tunebridge 3) to download it, then open it.
+3. Tap **Update** in Android's installer. Your music, playlists and settings stay.
+
+After that, updates work in the app again as usual. Tunebridge 1.x isn't affected.
+
 ## Switching editions
 
 Editions only go up: **1.x → Tunebridge 2 → Tunebridge 3**. Installing a higher edition over a lower one keeps your music,
