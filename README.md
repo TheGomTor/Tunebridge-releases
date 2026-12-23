@@ -7,14 +7,36 @@ This repository holds only the finished apps. Each release is one build and has 
 
 | File | Edition |
 |---|---|
-| `Tunebridge-1.4.NN.apk` | **Tunebridge** (1.x), the standard edition. Pick this one. |
+| `Tunebridge-1.5.NN.apk` | **Tunebridge** (1.x), the standard edition. Pick this one. |
 | `Tunebridge-2.2.NN.apk` | **Tunebridge 2**, the Friends and Family edition. Its extras go against some services' rules. |
 | `Tunebridge-3.0.NN.apk` | **Tunebridge 3**, the owner's personal edition with experimental extras. Not for general use. |
+
+## What it does
+
+**Every edition**
+- Plays your phone's music, your own servers (Subsonic / Navidrome, Jellyfin, Emby, Plex, Funkwhale), Google Drive, OneDrive,
+  YouTube Music, Spotify, Audius, Mixcloud, radio and podcasts from one queue.
+- 10-band equalizer, crossfade, headphone correction, sleep timer, wake-up alarms, synced lyrics and a visualizer.
+- Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
+- Offline downloads (never Spotify, YouTube or TIDAL), duplicate finder, tag fixing, and backups to a file or Google Drive.
+- Widgets, Android Auto and Chromecast.
+
+**Also in Tunebridge 2 and 3**
+- **Listen together:** you and your friends hear the same songs at the same moment.
+- Podcast downloads, chapters, descriptions, skip buttons and a speed for each show.
+- Pinned favourites on Home, and Continue listening from the exact second.
+- The settings for own servers, OneDrive and Android Auto are hidden.
+
+**Only in Tunebridge 3**
+- A new look and Now Playing, with a waveform for every source and the whole song's shape on the progress bar.
+- Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
+- New releases and On this day on Home, share cards, song comments, a quick settings tile and app icon shortcuts.
+- Batch downloads, search commands, CSV playlist import and TuneIn.
 
 ## Install
 
 1. Open the newest release below (**Releases** on the right) on your Android phone (Android 8 or newer).
-2. Tap the `Tunebridge-1.4.NN.apk` file to download it, then open it.
+2. Tap the `Tunebridge-1.5.NN.apk` file to download it, then open it.
 3. Android asks to allow installing apps from your browser: allow it once, then tap **Install**.
 4. Open **Tunebridge**. A short setup assistant helps with music access, background playback and the rest; every step can be skipped.
 
