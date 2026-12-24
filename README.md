@@ -7,9 +7,9 @@ This repository holds only the finished apps. Each release is one build and has 
 
 | File | Edition |
 |---|---|
-| `Tunebridge-1.5.NN.apk` | **Tunebridge** (1.x), the standard edition. Pick this one. |
-| `Tunebridge-2.2.NN.apk` | **Tunebridge 2**, the Friends and Family edition. Its extras go against some services' rules. |
-| `Tunebridge-3.0.NN.apk` | **Tunebridge 3**, the owner's personal edition with experimental extras. Not for general use. |
+| `Tunebridge-1.….apk` | **Tunebridge** (1.x), the standard edition. Pick this one. |
+| `Tunebridge-2.….apk` | **Tunebridge 2**, the Friends and Family edition. Its extras go against some services' rules. |
+| `Tunebridge-3.….apk` | **Tunebridge 3**, the owner's personal edition with experimental extras. Not for general use. |
 
 ## What it does
 
@@ -20,10 +20,12 @@ This repository holds only the finished apps. Each release is one build and has 
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
 - Offline downloads (never Spotify, YouTube or TIDAL), duplicate finder, tag fixing, and backups to a file or Google Drive.
 - Widgets, Android Auto and Chromecast.
+- Deleted songs can be added back while their file is still in Google Drive, OneDrive or on your server.
 
 **Also in Tunebridge 2 and 3**
 - **Music links open here:** tap a music link someone sends you and it opens in Tunebridge. Switch it on once in Settings › Open music links.
 - **Listen together:** you and your friends hear the same songs at the same moment.
+- The music waits for calls and other apps, and carries on by itself once it's quiet.
 - Podcast downloads, chapters, descriptions, skip buttons and a speed for each show.
 - TuneIn radio stations by category.
 - Pinned favourites on Home, and Continue listening from the exact second.
@@ -31,16 +33,20 @@ This repository holds only the finished apps. Each release is one build and has 
 
 **Only in Tunebridge 3**
 - A new look and Now Playing, with a waveform for every source and the whole song's shape on the progress bar.
+- It can be your phone's music app: tap a music file in another app and it plays straight away.
 - Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
-- New releases and On this day on Home, share cards, song comments, a quick settings tile and app icon shortcuts.
+- New releases and On this day on Home, links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
 - Batch downloads, search commands and CSV playlist import.
 
 ## Install
 
 1. Open the newest release below (**Releases** on the right) on your Android phone (Android 8 or newer).
-2. Tap the `Tunebridge-1.5.NN.apk` file to download it, then open it.
+2. Tap the file that starts with `Tunebridge-1` to download it, then open it.
 3. Android asks to allow installing apps from your browser: allow it once, then tap **Install**.
 4. Open **Tunebridge**. A short setup assistant helps with music access, background playback and the rest; every step can be skipped.
+
+If Tunebridge asks you to update **Android System WebView**, do that in the Play Store and open Tunebridge again. It's the part of
+Android that shows Tunebridge's screens, and a very old one can't protect your sign-ins.
 
 ## Updates
 
@@ -55,10 +61,19 @@ If you have **Tunebridge 2 2.2.48 or older**, or **Tunebridge 3 3.0.52 or older*
 "Couldn't update: The download isn't the version that was offered". Install the newer version by hand once:
 
 1. Open the newest release below on your phone.
-2. Tap `Tunebridge-2.2.NN.apk` (Tunebridge 2) or `Tunebridge-3.0.NN.apk` (Tunebridge 3) to download it, then open it.
+2. Tap the file that starts with `Tunebridge-2` (Tunebridge 2) or `Tunebridge-3` (Tunebridge 3) to download it, then open it.
 3. Tap **Update** in Android's installer. Your music, playlists and settings stay.
 
 After that, updates work in the app again as usual. Tunebridge 1.x isn't affected.
+
+## Privacy and security
+
+- No account of ours and no server in between: your library stays on your phone.
+- Sign-ins, keys and passwords are encrypted on the phone and never go in backups or the error log.
+- The main services you sign in to, and app updates, only use encrypted connections. Tunebridge asks before it sends a sign-in for your
+  own server over the internet unencrypted.
+- Songs you cast go through your phone, so the Chromecast never gets your server sign-in.
+- An update only installs if it's signed with the same key as the version you have.
 
 ## Switching editions
 
