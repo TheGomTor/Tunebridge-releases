@@ -22,6 +22,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - Widgets, Android Auto and Chromecast.
 
 **Also in Tunebridge 2 and 3**
+- **Music links open here:** tap a music link someone sends you and it opens in Tunebridge. Switch it on once in Settings › Open music links.
 - **Listen together:** you and your friends hear the same songs at the same moment.
 - Podcast downloads, chapters, descriptions, skip buttons and a speed for each show.
 - TuneIn radio stations by category.
