@@ -16,7 +16,8 @@ This repository holds only the finished apps. Each release is one build and has 
 **Every edition**
 - Plays your phone's music, your own servers (Subsonic / Navidrome, Jellyfin, Emby, Plex, Funkwhale), Google Drive, OneDrive,
   YouTube Music, Spotify, Audius, Mixcloud, radio and podcasts from one queue.
-- **Identify a song** playing around you, or in a voice note or video: your own songs without internet, any other with a token of your own from AudD, an online service.
+- **Identify a song** playing around you, or in a voice note or video: your own songs without internet, any other with a token of your own from AudD, an online service. When nothing is found, it says what may be wrong.
+- When a YouTube video can't play in other apps, Tunebridge looks for another upload of the same song.
 - 10-band equalizer, crossfade, headphone correction, sleep timer, wake-up alarms, synced lyrics and a visualizer.
 - Six looks, and thirteen colours for the logo, app icon, buttons and sliders, from Sunset to Midnight blue, Rose gold and Bronze.
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
