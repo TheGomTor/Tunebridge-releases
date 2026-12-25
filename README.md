@@ -16,6 +16,7 @@ This repository holds only the finished apps. Each release is one build and has 
 **Every edition**
 - Plays your phone's music, your own servers (Subsonic / Navidrome, Jellyfin, Emby, Plex, Funkwhale), Google Drive, OneDrive,
   YouTube Music, Spotify, Audius, Mixcloud, radio and podcasts from one queue.
+- **Identify a song** playing around you, or in a voice note or video: your own songs without internet, any other with a token of your own from AudD, an online service.
 - 10-band equalizer, crossfade, headphone correction, sleep timer, wake-up alarms, synced lyrics and a visualizer.
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
 - Offline downloads (never Spotify, YouTube or TIDAL), duplicate finder, tag fixing, and backups to a file or Google Drive.
@@ -34,6 +35,10 @@ This repository holds only the finished apps. Each release is one build and has 
 **Only in Tunebridge 3**
 - A new look and Now Playing, with a waveform for every source and the whole song's shape on the progress bar.
 - It can be your phone's music app: tap a music file in another app and it plays straight away.
+- A driving screen with very large buttons and voice search, which can open by itself when your car connects.
+- Playlist folders, sorting and searching inside playlists, and a search that forgives typing mistakes and finds songs by their lyrics.
+- An advanced equalizer, DJ-style transitions on the beat, and mixes by how songs sound (calm, energetic, upbeat, dark).
+- Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
 - Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
 - New releases and On this day on Home, links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
 - Batch downloads, search commands and CSV playlist import.
@@ -72,6 +77,8 @@ After that, updates work in the app again as usual. Tunebridge 1.x isn't affecte
 - Sign-ins, keys and passwords are encrypted on the phone and never go in backups or the error log.
 - The main services you sign in to, and app updates, only use encrypted connections. Tunebridge asks before it sends a sign-in for your
   own server over the internet unencrypted.
+- The microphone is only used when you tap a button for it, and recordings aren't kept. A snippet goes to AudD only if you've saved a token and
+  it isn't one of your own songs.
 - Songs you cast go through your phone, so the Chromecast never gets your server sign-in.
 - An update only installs if it's signed with the same key as the version you have.
 
