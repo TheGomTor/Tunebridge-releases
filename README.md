@@ -43,7 +43,9 @@ This repository holds only the finished apps. Each release is one build and has 
 - DJ-style transitions on the beat, with a view of what Tunebridge has learned for them so far, and crossfade between more sources.
 - Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
 - Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
-- New releases and On this day on Home, links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
+- Ringtones from any part of a song, with a suggestion for the best part.
+- New releases on Home with really new music, mostly by artists you don't have yet, and On this day.
+- Links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
 - Batch downloads, search commands and CSV playlist import.
 
 ## Install
