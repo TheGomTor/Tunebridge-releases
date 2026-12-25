@@ -38,7 +38,8 @@ This repository holds only the finished apps. Each release is one build and has 
 - It can be your phone's music app: tap a music file in another app and it plays straight away.
 - A driving screen with very large buttons and voice search, which can open by itself when your car connects.
 - Playlist folders, sorting and searching inside playlists, and a search that forgives typing mistakes and finds songs by their lyrics.
-- An advanced equalizer, DJ-style transitions on the beat, crossfade between more sources, and mixes by how songs sound (calm, energetic, upbeat, dark).
+- An advanced equalizer, and mixes by how songs sound (calm, energetic, upbeat, dark).
+- DJ-style transitions on the beat, and crossfade between more sources.
 - Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
 - Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
 - New releases and On this day on Home, links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
@@ -61,6 +62,9 @@ build changed something for it. Tap **Update**, allow **Install unknown apps** f
 **Update** in Android's installer. Your music, playlists and settings stay. You can also check by hand in Settings ›
 Backup & help › About Tunebridge › **Check for updates**.
 
+If your phone ever puts an older version back over a newer one, Tunebridge says so the next time it starts and offers the newest
+version straight away (from build 517).
+
 ### One-time step for Tunebridge 2 and 3 (from build 406)
 
 If you have **Tunebridge 2 2.2.48 or older**, or **Tunebridge 3 3.0.52 or older**, the in-app update stops with
@@ -79,8 +83,8 @@ After that, updates work in the app again as usual. Tunebridge 1.x isn't affecte
 - The main services you sign in to, and app updates, only use encrypted connections. Tunebridge asks before it sends a sign-in for your
   own server over the internet unencrypted.
 - The microphone is only used when you tap a button for it, and recordings aren't kept. A snippet goes to AudD only if you've saved a token and
-  it isn't one of your own songs. In Tunebridge 3, the waveform for streaming songs needs the same permission, but it only reads the phone's own sound and
-  records nothing.
+  it isn't one of your own songs. In Tunebridge 3, the waveform and DJ transitions for streaming songs need the same permission, but they only read how loud the
+  phone's own sound is and record nothing.
 - Songs you cast go through your phone, so the Chromecast never gets your server sign-in.
 - An update only installs if it's signed with the same key as the version you have.
 
