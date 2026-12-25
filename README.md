@@ -40,6 +40,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - It can be your phone's music app: tap a music file in another app and it plays straight away.
 - A driving screen with very large buttons and voice search, which can open by itself when your car connects.
 - Playlist folders, sorting and searching inside playlists, and a search that forgives typing mistakes and finds songs by their lyrics.
+- Smart playlists with up to 20 new songs a day that you don't have yet, played from your streaming services.
 - An advanced equalizer, and mixes by how songs sound (calm, energetic, upbeat, dark).
 - DJ-style transitions on the beat, with a view of what Tunebridge has learned for them so far, and crossfade between more sources.
 - Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
