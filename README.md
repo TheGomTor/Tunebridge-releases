@@ -39,7 +39,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - A driving screen with very large buttons and voice search, which can open by itself when your car connects.
 - Playlist folders, sorting and searching inside playlists, and a search that forgives typing mistakes and finds songs by their lyrics.
 - An advanced equalizer, and mixes by how songs sound (calm, energetic, upbeat, dark).
-- DJ-style transitions on the beat, and crossfade between more sources.
+- DJ-style transitions on the beat, with a view of what Tunebridge has learned for them so far, and crossfade between more sources.
 - Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
 - Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
 - New releases and On this day on Home, links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
