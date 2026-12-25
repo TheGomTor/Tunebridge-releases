@@ -23,6 +23,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
 - Offline downloads (never Spotify, YouTube or TIDAL), duplicate finder, tag fixing, and backups to a file or Google Drive.
 - Widgets, Android Auto and Chromecast.
+- Deleting a playlist asks whether its songs should go too. Liked songs, songs in another playlist and your own files stay.
 - Deleted songs can be added back while their file is still in Google Drive, OneDrive or on your server.
 
 **Also in Tunebridge 2 and 3**
