@@ -18,6 +18,7 @@ This repository holds only the finished apps. Each release is one build and has 
   YouTube Music, Spotify, Audius, Mixcloud, radio and podcasts from one queue.
 - **Identify a song** playing around you, or in a voice note or video: your own songs without internet, any other with a token of your own from AudD, an online service.
 - 10-band equalizer, crossfade, headphone correction, sleep timer, wake-up alarms, synced lyrics and a visualizer.
+- Six looks, and thirteen colours for the logo, app icon, buttons and sliders, from Sunset to Midnight blue, Rose gold and Bronze.
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
 - Offline downloads (never Spotify, YouTube or TIDAL), duplicate finder, tag fixing, and backups to a file or Google Drive.
 - Widgets, Android Auto and Chromecast.
