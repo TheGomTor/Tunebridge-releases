@@ -17,9 +17,11 @@ This repository holds only the finished apps. Each release is one build and has 
 - Plays your phone's music, your own servers (Subsonic / Navidrome, Jellyfin, Emby, Plex, Funkwhale), Google Drive, OneDrive,
   YouTube Music, Spotify, Audius, Mixcloud, radio and podcasts from one queue.
 - **Identify a song** playing around you, or in a voice note or video: your own songs without internet, any other with a token of your own from AudD, an online service. When nothing is found, it says what may be wrong.
+- A Spotify song that isn't offered in your country is replaced by another version, from Spotify or another service.
 - When a YouTube video can't play in other apps, Tunebridge looks for another upload of the same song.
 - 10-band equalizer, crossfade, headphone correction, sleep timer, wake-up alarms, synced lyrics and a visualizer.
 - Six looks, and thirteen colours for the logo, app icon, buttons and sliders, from Sunset to Night blue, Rose gold and Bronze.
+- A Library with your playlists in groups, each with a play button, and Settings in short sections with a search box.
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
 - Offline downloads (never Spotify, YouTube or TIDAL), duplicate finder, tag fixing, and backups to a file or Google Drive.
 - Widgets, Android Auto and Chromecast.
@@ -32,6 +34,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - The music waits for calls and other apps, and carries on by itself once it's quiet.
 - Podcast downloads, chapters, descriptions, skip buttons and a speed for each show.
 - TuneIn radio stations by category.
+- A Home you arrange yourself, with your music in one block.
 - Pinned favourites on Home, and Continue listening from the exact second.
 - The settings for own servers, OneDrive and Android Auto are hidden.
 
@@ -41,6 +44,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - A driving screen with very large buttons and voice search, which can open by itself when your car connects.
 - Playlist folders, sorting and searching inside playlists, and a search that forgives typing mistakes and finds songs by their lyrics.
 - Smart playlists with up to 20 new songs a day that you don't have yet, played from your streaming services.
+- Songs you play, and the next few, stay on the phone, so the music plays on without internet (not Spotify, YouTube or TIDAL).
 - An advanced equalizer, and mixes by how songs sound (calm, energetic, upbeat, dark).
 - DJ-style transitions on the beat, with a view of what Tunebridge has learned for them so far, and crossfade between more sources.
 - Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
