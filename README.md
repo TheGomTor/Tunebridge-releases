@@ -27,7 +27,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - Deleted songs can be added back while their file is still in Google Drive, OneDrive or on your server.
 
 **Also in Tunebridge 2 and 3**
-- **Music links open here:** tap a music link someone sends you and it opens in Tunebridge. Switch it on once in Settings › Open music links.
+- **Music links open here:** tap a music link someone sends you and it opens in Tunebridge. Switch it on once in Settings › Car and shortcuts › Open music links.
 - **Listen together:** you and your friends hear the same songs at the same moment.
 - The music waits for calls and other apps, and carries on by itself once it's quiet.
 - Podcast downloads, chapters, descriptions, skip buttons and a speed for each show.
@@ -65,7 +65,7 @@ Android that shows Tunebridge's screens, and a very old one can't protect your s
 Tunebridge looks here each time it starts and tells you when a new version of **your edition** is out, but only when that
 build changed something for it. Tap **Update**, allow **Install unknown apps** for Tunebridge the first time, then
 **Update** in Android's installer. Your music, playlists and settings stay. You can also check by hand in Settings ›
-Backup & help › About Tunebridge › **Check for updates**.
+Help and about › About Tunebridge › **Check for updates**.
 
 If your phone ever puts an older version back over a newer one, Tunebridge says so the next time it starts and offers the newest
 version straight away (from build 517).
@@ -97,7 +97,7 @@ After that, updates work in the app again as usual. Tunebridge 1.x isn't affecte
 
 Editions only go up: **1.x → Tunebridge 2 → Tunebridge 3**. Installing a higher edition over a lower one keeps your music,
 playlists and settings. Going back down isn't possible by installing over it (Android says "App not installed"):
-uninstall the higher edition first, then install the one you want, and restore your backup (Settings › Backup & help ›
+uninstall the higher edition first, then install the one you want, and restore your backup (Settings › Backup and storage ›
 Backup, or Google Drive) to get your playlists and likes back.
 
 ## What's new
@@ -107,4 +107,4 @@ Each release lists its changes grouped by edition (All editions, Tunebridge 1.x,
 
 ## Questions or problems
 
-Settings › Backup & help › Advanced › **Error log** › Share sends a log with no keys, passwords or e-mail addresses in it.
+Settings › Help and about › **Error log** › Share sends a log with no keys, passwords or e-mail addresses in it.
