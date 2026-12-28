@@ -19,7 +19,8 @@ This repository holds only the finished apps. Each release is one build and has 
 - **Identify a song** playing around you, or in a voice note or video: your own songs without internet, any other with a token of your own from AudD, an online service. When nothing is found, it says what may be wrong.
 - A Spotify song that isn't offered in your country is replaced by another version, from Spotify or another service.
 - When a YouTube video can't play in other apps, Tunebridge looks for another upload of the same song.
-- 10-band equalizer, crossfade, headphone correction, sleep timer, wake-up alarms, synced lyrics and a visualizer.
+- 10-band equalizer, crossfade, headphone correction, sleep timer, synced lyrics and a visualizer.
+- Wake-up alarms with your own music. If the music doesn't start, the phone rings by itself.
 - Six looks, and thirteen colours for the logo, app icon, buttons and sliders, from Sunset to Night blue, Rose gold and Bronze.
 - A Library with your playlists in groups, each with a play button, and Settings in short sections with a search box.
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
@@ -52,7 +53,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - Ringtones from any part of a song, with a suggestion for the best part.
 - New releases on Home with really new music, mostly by artists you don't have yet, and On this day.
 - Links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
-- Batch downloads, search commands and CSV playlist import.
+- Batch downloads, search commands that look through your whole library, and CSV playlist import.
 
 ## Install
 
