@@ -29,8 +29,22 @@ This repository holds only the finished apps. Each release is one build and has 
 - If Android stops the music because the phone ran short of memory, a notification lets you carry on with one tap.
 - Deleting a playlist asks whether its songs should go too. Liked songs, songs in another playlist and your own files stay.
 - Deleted songs can be added back while their file is still in Google Drive, OneDrive or on your server.
+- It can be your phone's music app: tap a music file in another app and it plays straight away.
+- Playlist folders, sorting and searching inside playlists, and a search that forgives typing mistakes and finds songs by their lyrics.
+- Smart playlists with up to 20 new songs a day that you don't have yet, played from your streaming services (a switch on each list; off at first in 1.x and Tunebridge 2).
+- Songs you play, and the next few, stay on the phone, so the music plays on without internet (not Spotify, YouTube or TIDAL; a switch in Settings, off at first in 1.x and Tunebridge 2).
+- An advanced equalizer, and mixes by how songs sound (calm, energetic, upbeat, dark).
+- DJ-style transitions on the beat, between songs Tunebridge plays itself.
+- Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
+- Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
+- Ringtones from any part of a song, with a suggestion for the best part.
+- New releases on Home with really new music, mostly by artists you don't have yet, and On this day.
+- Links and picture cards to share a song, a quick settings tile and app icon shortcuts.
+- The whole song's shape on the progress bar.
+- Search commands that look through your whole library, and CSV playlist import.
 
 **Also in Tunebridge 2 and 3**
+- **Search by genre:** type "rock" or "hip hop" for a random mix of songs, other ones every time you ask.
 - **Music links open here:** tap a music link someone sends you and it opens in Tunebridge. Switch it on once in Settings › Car and shortcuts › Open music links.
 - **Listen together:** you and your friends hear the same songs at the same moment.
 - The music waits for calls and other apps, and carries on by itself once it's quiet.
@@ -41,19 +55,9 @@ This repository holds only the finished apps. Each release is one build and has 
 - The settings for own servers, OneDrive and Android Auto are hidden.
 
 **Only in Tunebridge 3**
-- A new look and Now Playing, with a waveform for every source and the whole song's shape on the progress bar.
-- It can be your phone's music app: tap a music file in another app and it plays straight away.
+- A new look and Now Playing, with a waveform for every source.
+- Crossfade between more sources, and transitions on the beat with Spotify and YouTube, with a view of what Tunebridge has learned for them so far.
 - A driving screen with very large buttons and voice search, which can open by itself when your car connects.
-- Playlist folders, sorting and searching inside playlists, and a search that forgives typing mistakes and finds songs by their lyrics.
-- Smart playlists with up to 20 new songs a day that you don't have yet, played from your streaming services.
-- Songs you play, and the next few, stay on the phone, so the music plays on without internet (not Spotify, YouTube or TIDAL).
-- An advanced equalizer, and mixes by how songs sound (calm, energetic, upbeat, dark).
-- DJ-style transitions on the beat, with a view of what Tunebridge has learned for them so far, and crossfade between more sources.
-- Your older listening history from Spotify, ListenBrainz or Last.fm in your stats.
-- Pitch per song, looping part of a song, bookmarks, and earlier queues to go back to.
-- Ringtones from any part of a song, with a suggestion for the best part.
-- New releases on Home with really new music, mostly by artists you don't have yet, and On this day.
-- Links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
 - Free music: whole concerts, albums and songs from the Internet Archive and other open servers, without an account.
 - Audiobooks: your own files and LibriVox's free books, with your place, chapters and speed, kept apart from your music.
 - Your own videos, with subtitles, swipes for volume and brightness and a floating window. Music videos can go in your playlists.
@@ -61,7 +65,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - Lyrics translated under each line, on your phone, into any of 59 languages.
 - Afrikaans as a genre for your own songs.
 - Downloads you can pause, schedule, cancel and retry, also a whole concert at once.
-- Picking many songs to download at once, search commands that look through your whole library, and CSV playlist import.
+- Picking many songs to download at once, and song comments.
 
 ## Install
 
