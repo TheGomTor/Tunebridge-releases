@@ -26,6 +26,7 @@ This repository holds only the finished apps. Each release is one build and has 
 - Smart playlists, shared playlists, Just for you mixes, listening stats with a yearly recap, and scrobbling.
 - Offline downloads (never Spotify, YouTube or TIDAL), duplicate finder, tag fixing, and backups to a file or Google Drive.
 - Widgets, Android Auto and Chromecast.
+- If Android stops the music because the phone ran short of memory, a notification lets you carry on with one tap.
 - Deleting a playlist asks whether its songs should go too. Liked songs, songs in another playlist and your own files stay.
 - Deleted songs can be added back while their file is still in Google Drive, OneDrive or on your server.
 
@@ -53,7 +54,14 @@ This repository holds only the finished apps. Each release is one build and has 
 - Ringtones from any part of a song, with a suggestion for the best part.
 - New releases on Home with really new music, mostly by artists you don't have yet, and On this day.
 - Links and picture cards to share a song, song comments, a quick settings tile and app icon shortcuts.
-- Batch downloads, search commands that look through your whole library, and CSV playlist import.
+- Free music: whole concerts, albums and songs from the Internet Archive and other open servers, without an account.
+- Audiobooks: your own files and LibriVox's free books, with your place, chapters and speed, kept apart from your music.
+- Your own videos, with subtitles, swipes for volume and brightness and a floating window. Music videos can go in your playlists.
+- Play by voice from Search, a widget or an icon on your home screen.
+- Lyrics translated under each line, on your phone, into any of 59 languages.
+- Afrikaans as a genre for your own songs.
+- Downloads you can pause, schedule, cancel and retry, also a whole concert at once.
+- Picking many songs to download at once, search commands that look through your whole library, and CSV playlist import.
 
 ## Install
 
@@ -93,7 +101,7 @@ After that, updates work in the app again as usual. Tunebridge 1.x isn't affecte
 - The main services you sign in to, and app updates, only use encrypted connections. Tunebridge asks before it sends a sign-in for your
   own server over the internet unencrypted.
 - The microphone is only used when you tap a button for it, and recordings aren't kept. A snippet goes to AudD only if you've saved a token and
-  it isn't one of your own songs. In Tunebridge 3, the waveform and DJ transitions for streaming songs need the same permission, but they only read how loud the
+  it isn't one of your own songs. In Tunebridge 3, play by voice uses the phone's own speech recognition (usually Google's). The waveform and DJ transitions for streaming songs need the same permission, but they only read how loud the
   phone's own sound is and record nothing.
 - Songs you cast go through your phone, so the Chromecast never gets your server sign-in.
 - An update only installs if it's signed with the same key as the version you have.
